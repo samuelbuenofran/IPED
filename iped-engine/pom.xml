@@ -124,7 +124,7 @@
         <dependency>
 			<groupId>com.microsoft.sqlserver</groupId>
 			<artifactId>mssql-jdbc</artifactId>
-			<version>6.2.0.jre8</version>
+			<version>10.2.4.jre8</version>
 		</dependency>
         <dependency>
             <groupId>org.apache.lucene</groupId>
@@ -182,7 +182,7 @@
         <dependency>
             <groupId>io.minio</groupId>
             <artifactId>minio</artifactId>
-            <version>8.3.8</version>
+            <version>8.6.0</version>
         </dependency>
         <dependency>
             <groupId>postgresql</groupId>
@@ -318,7 +318,7 @@
             <groupId>org.apache.commons</groupId>
             <artifactId>commons-compress</artifactId>
             <!-- check https://github.com/sepinf-inc/IPED/issues/1068 when upgrading this -->
-            <version>1.21</version>
+            <version>1.26.0</version>
         </dependency>
         <dependency>
             <groupId>org.apache.tika</groupId>
